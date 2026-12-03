@@ -7,7 +7,7 @@
 </p>
 <h1>Problem Description</h1>
 <hr>
-<h2>Wumpus World</h2>
+<h2>Wumpus World</h2
 <hr>
 The Wumpus world is a simple world example to illustrate the worth of a knowledge-based agent and to represent knowledge representation.
 
